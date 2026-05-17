@@ -1,0 +1,88 @@
+{
+  "business_companies": [
+    "沈阳三生",
+    "辽宁三生",
+    "赛保尔",
+    "天台山",
+    "三生国健",
+    "沈阳三生制药有限责任公司",
+    "辽宁三生科技发展有限公司",
+    "广东赛保尔生物医药有限公司",
+    "浙江天台山制药有限公司",
+    "三生国健药业（上海）股份有限公司"
+  ],
+  "flow_columns": {
+    "sale_month": "销售年月",
+    "sale_date": "销售日期",
+    "seller_id": "经销商ID",
+    "seller_name": "经销商名称",
+    "seller_level": "经销商级别",
+    "buyer_id": "标准客户ID",
+    "buyer_name": "标准客户名称",
+    "buyer_level": "标准客户级别",
+    "product_id": "标准产品ID",
+    "product_name": "标准产品名称",
+    "spec_id": "标准品规ID",
+    "spec_name": "标准品规名称",
+    "batch_no": "标准批号",
+    "qty": "标准数量",
+    "upstream_type": "上游机构类型",
+    "downstream_type": "下游机构类型",
+    "downstream_category": "下游机构类别"
+  },
+  "start_columns": {
+    "customer_name": "客户",
+    "is_start": "是否起点"
+  },
+  "sfe_columns": {
+    "year": "年度",
+    "month": "月份",
+    "region": "大区",
+    "province": "标准省份",
+    "customer_name": "客户名称",
+    "product_name": "标准产品",
+    "spec_name": "标准规格",
+    "qty": "学术接受度指数（Z）",
+    "tax_price": "含税单价",
+    "tax_amount": "价税合计"
+  },
+  "special_policy_columns": {
+    "policy_no": "流程单号",
+    "policy_type": "政策类型",
+    "business_company": "业务公司",
+    "first_dealer": "一级经销商",
+    "second_dealer": "二级经销商",
+    "third_dealer": "三级经销商",
+    "terminal_name": "医院名称",
+    "product_id": "产品编码",
+    "product_name": "产品名称",
+    "start_date": "补差开始日期",
+    "end_date": "补差结束日期",
+    "price": "补差单价",
+    "status": "状态"
+  },
+  "commercial_policy_columns": {
+    "policy_no": "流程单号",
+    "business_company": "业务公司",
+    "dealer_name": "一级经销商",
+    "product_id": "产品编码",
+    "product_name": "产品名称",
+    "effective_date": "执行日期",
+    "assessment_price": "一级商业考核价",
+    "bid_price": "中标价",
+    "supply_price": "供货单价",
+    "approval_status": "审批状态",
+    "execution_status": "执行状态"
+  },
+  "terminal_type_keywords": {
+    "hospital": ["医院", "卫生院", "卫生室", "诊所", "门诊"],
+    "pharmacy": ["药房", "药店", "大药房"],
+    "commercial": ["医药", "商业", "物流", "配送", "控股", "集团"]
+  },
+  "matching_rules": {
+    "allow_cross_batch_as_review_only": true,
+    "commercial_policy_status_keywords": ["审批通过", "执行中", "正常", "有效"],
+    "max_trace_depth": 8,
+    "chunzhi_lookback_months": 12
+  }
+}
